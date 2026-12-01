@@ -1,6 +1,7 @@
 /* board.css — air.feilogistics.app additions on top of the FEI hub stylesheet (styles.css).
    Generated assets: edit /workspace/scan/ika/board_assets/board.css, the generator copies it on every build. */
 .container--wide{max-width:1480px}
+.scroll-hint{display:none;margin:0 0 8px;font-size:.75rem;color:var(--fei-text-muted)}
 .board-sum{margin:0 0 14px;font-size:.9375rem;color:var(--fei-text-muted)}
 .board-sum b{color:var(--fei-text)}
 .uk{color:#7a6200;font-style:italic;background:var(--fei-yellow-tint);border-radius:4px;padding:0 4px}
@@ -39,7 +40,7 @@ tr.is-pending td:first-child{box-shadow:inset 4px 0 0 var(--fei-yellow)}
 .dep-details .ledger-card{margin-top:8px;border-top-color:#9aa;opacity:.92}
 .dep-details .board-table{min-width:0}
 .dep-details tr.dep-row td{color:#444}
-@media (max-width:1300px){
+@media (max-width:767px){
 
   .ledger-card {
     background-color: transparent;
@@ -139,3 +140,29 @@ tr.is-pending td:first-child{box-shadow:inset 4px 0 0 var(--fei-yellow)}
   .ledger-table tbody tr.dep-row td .cv{text-align:right}
 }
 @media (max-width:639px){.topbar-product{font-size:.8125rem}.page-host-pill{font-size:.8125rem}}
+
+/* Real table from 768px up (K 2026-12-01): compact type, wrapped text, horizontal scroll inside the card, sticky first column. Stacked cards only below 768px. */
+@media (min-width:768px){
+  .ledger-card{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .ledger-table{font-size:.75rem}
+  .board-table{min-width:1060px;font-size:.75rem}
+  .board-table thead th,.dep-details .ledger-table thead th{padding:9px 8px;font-size:.625rem}
+  .board-table tbody td,.dep-details .ledger-table tbody td{padding:8px}
+  .board-table td .mono-sub{font-size:.6875rem}
+  .board-table td .mono-sub.om{font-size:.75rem}
+  .board-table .mono{font-size:.8125rem}
+  .board-table td:nth-child(1){min-width:112px}.board-table td:nth-child(4){min-width:118px}.board-table td:nth-child(5){min-width:92px}
+  .board-table td:nth-child(8){min-width:108px}.board-table td:nth-child(9){min-width:170px}.board-table td:nth-child(10){min-width:88px}.board-table td:nth-child(11){min-width:104px}
+  .btn-track{padding:6px 10px;font-size:.75rem}
+  .ledger-table thead th:first-child,.ledger-table tbody td:first-child{position:sticky;left:0;z-index:2;box-shadow:1px 0 0 var(--fei-border)}
+  .ledger-table thead th:first-child{background:var(--fei-bg)}
+  .ledger-table tbody td:first-child{background:var(--fei-surface)}
+  .ledger-table tbody tr:hover td:first-child{background:var(--fei-bg)}
+  .ledger-table tbody tr.sec td:first-child{background:var(--fei-bg);position:static;box-shadow:none}
+  .ledger-table tbody tr.is-pending td:first-child{background:var(--fei-yellow-tint);box-shadow:inset 4px 0 0 var(--fei-yellow),1px 0 0 var(--fei-border)}
+}
+@media (min-width:768px){.sec-t{position:sticky;left:12px;display:inline-block;white-space:nowrap}}
+@media (min-width:768px) and (max-width:1100px){
+  .container,.container--wide{padding:0 14px}
+  .scroll-hint{display:block}
+}

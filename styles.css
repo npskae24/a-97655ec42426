@@ -932,7 +932,7 @@ img {
   }
 }
 
-@media (max-width: 840px) {
+@media (max-width: 767px) {
   .ledger-card {
     background-color: transparent;
     border: 0;
