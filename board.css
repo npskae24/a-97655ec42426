@@ -1,5 +1,17 @@
-/* board.css — air.feilogistics.app additions on top of the FEI hub stylesheet (styles.css).
-   Generated assets: edit /workspace/scan/ika/board_assets/board.css, the generator copies it on every build. */
+/* board.css — air.feilogistics.app additions on top of the FEI hub stylesheet (styles.css). */
+.board-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.board-tab{appearance:none;border:1px solid var(--fei-border);background:var(--fei-surface);color:var(--fei-teal-dark);
+  font-family:var(--fei-font-sans);font-weight:700;font-size:.875rem;padding:8px 14px;border-radius:999px;cursor:pointer}
+.board-tab:hover{background:var(--fei-teal-tint)}
+.board-tab.is-active{background:var(--fei-teal-dark);border-color:var(--fei-teal-dark);color:#fff}
+.board-tab:focus-visible{outline:2px solid var(--fei-teal);outline-offset:2px}
+.empty-state{padding:28px 22px;background:var(--fei-surface);border:1px solid var(--fei-border);border-top:3px solid var(--fei-teal);border-radius:8px}
+.empty-state p{margin:0 0 8px;color:var(--fei-text-muted)}
+.empty-state p:first-child{color:var(--fei-text);font-size:1.05rem}
+.inbound-table{min-width:1040px}
+.inbound-table td:last-child{min-width:108px}
+.inbound-scroll-hint{display:none}
+.t-im{background:#e8f4ea;color:#1d5a32}
 .container--wide{max-width:1480px}
 .scroll-hint{display:none;margin:0 0 8px;font-size:.75rem;color:var(--fei-text-muted)}
 .board-sum{margin:0 0 14px;font-size:.9375rem;color:var(--fei-text-muted)}
@@ -128,7 +140,7 @@ tr.is-pending td:first-child{box-shadow:inset 4px 0 0 var(--fei-yellow)}
     gap: 8px 12px;
   }
 
-  .board-table{min-width:0}
+  .board-table,.inbound-table{min-width:0}
   .ledger-card{overflow-x:visible}
   .ledger-table tbody tr.is-pending{background:var(--fei-yellow-tint);border-left:6px solid var(--fei-yellow)}
   .ledger-table tbody tr.is-pending td{background:transparent;box-shadow:none}
@@ -143,9 +155,13 @@ tr.is-pending td:first-child{box-shadow:inset 4px 0 0 var(--fei-yellow)}
 
 /* Real table from 768px up (K 2026-12-01): compact type, wrapped text, horizontal scroll inside the card, sticky first column. Stacked cards only below 768px. */
 @media (min-width:768px){
+  .inbound-scroll-hint{display:block}
   .ledger-card{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .ledger-table{font-size:.75rem}
   .board-table{min-width:1060px;font-size:.75rem}
+  .inbound-table{min-width:1040px}
+  .inbound-table td:last-child{min-width:108px}
+.inbound-table td:last-child{min-width:108px}
   .board-table thead th,.dep-details .ledger-table thead th{padding:9px 8px;font-size:.625rem}
   .board-table tbody td,.dep-details .ledger-table tbody td{padding:8px}
   .board-table td .mono-sub{font-size:.6875rem}
