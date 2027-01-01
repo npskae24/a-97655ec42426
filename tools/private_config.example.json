@@ -1,0 +1,13 @@
+{
+  "names": [
+    "example customer",
+    "example person"
+  ],
+  "name_rewrite": [
+    {
+      "pattern": "\\bExamplePerson\\b",
+      "replacement": "CoLoaderX",
+      "ignore_case": true
+    }
+  ]
+}

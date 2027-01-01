@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+private_config.json
+tools/private_config.json
+*.xlsx
+!tools/fixtures/*.xlsx
