@@ -12,7 +12,12 @@
 <span class="topbar-divider" aria-hidden="true"></span><span class="topbar-product">air.feilogistics.app</span></div></div></header>
 <main class="main"><section id="ledger" class="page-section" aria-labelledby="air-title"><div class="container container--wide">
 <div class="page-header"><div><h1 id="air-title" class="page-title">Air shipments</h1><p class="page-title-th" lang="th">งานขนส่งทางอากาศ</p></div>
-<span class="page-host-pill">updated 01 Jan 2027 08:49 BKK</span></div>
+<span class="page-host-pill">updated 02 Jan 2027 01:19 BKK</span></div>
+<div class="board-tabs" role="tablist" aria-label="Air shipment direction">
+<button type="button" class="board-tab is-active" role="tab" id="tab-export" aria-controls="panel-export" aria-selected="true">Export / Transit (6)</button>
+<button type="button" class="board-tab" role="tab" id="tab-inbound" aria-controls="panel-inbound" aria-selected="false">Inbound (1)</button>
+</div>
+<div class="board-panel" id="panel-export" role="tabpanel" aria-labelledby="tab-export">
 <p class="board-sum"><b>6</b> shipments · <b>1</b> to confirm (highlighted) · <span class="uk">?</span> / PENDING = not known yet</p>
 <p class="scroll-hint">↔ Scroll the table sideways to see Status and Track (Lane stays fixed).</p>
 <div class="ledger-card"><table class="ledger-table board-table"><thead><tr><th scope="col">Lane</th><th scope="col">Pcs / Weight</th><th scope="col">Load</th><th scope="col">Flight / ETD</th><th scope="col">Cut-off</th><th scope="col">ETA BKK</th><th scope="col">MAWB</th><th scope="col">Airline</th><th scope="col">Notes</th><th scope="col">Status</th><th scope="col">Track</th></tr></thead><tbody><tr class="sec"><td colspan="11"><span class="sec-t">Week 1: 28 Dec 2026 – 3 Jan 2027</span></td></tr><tr class="job-row is-pending">
@@ -92,9 +97,52 @@
 <td data-label="Status"><div class="cv"><span class="status-chip status-chip--done">Departed</span></div></td>
 <td data-label="Track"><div class="cv"><div class="track-actions"><a class="btn-track" href="https://chorus.thaicargo.com/skychain/app?service=page/nwp:Trackshipmt" target="_blank" rel="noopener noreferrer" data-copy="217-11327186" title="Copies 217-11327186 — paste it on the tracking page">Track MAWB ↗</a><a class="track-secondary" href="https://www.thaicargo.com/" target="_blank" rel="noopener noreferrer">Official site ↗</a></div></div></td></tr></tbody></table></div></details>
 <p class="ledger-footnote">Track MAWB opens the airline/terminal tracking page in a new tab and copies the MAWB number — paste it into the page (tap a MAWB to copy it). Thai Cargo covers TG / VZ / SQ / VV / W5 / CA at BKK; other airlines open BFS or track-trace.com.</p>
+</div>
+<div class="board-panel" id="panel-inbound" role="tabpanel" aria-labelledby="tab-inbound" hidden>
+<p class="board-sum"><b>0</b> inbound · <b>1</b> arrived (last 7 days) · <b>0</b> to confirm (highlighted) · <span class="uk">?</span> / PENDING = not known yet</p>
+<p class="scroll-hint inbound-scroll-hint">↔ Scroll the table sideways to see Status and Track (Origin stays fixed).</p>
+<p class="board-sum">No inbound jobs still in transit. Recently arrived jobs are listed below.</p>
+<details class="dep-details" open><summary>Arrived (last 7 days) — 1 shipments</summary><div class="ledger-card"><table class="ledger-table board-table inbound-table"><thead><tr><th scope="col">Origin</th><th scope="col">Pcs / Weight</th><th scope="col">ETD origin</th><th scope="col">Flight</th><th scope="col">ETA BKK</th><th scope="col">ATA BKK</th><th scope="col">Terminal</th><th scope="col">MAWB</th><th scope="col">Customs / docs</th><th scope="col">Storage / onward</th><th scope="col">Notes</th><th scope="col">Status</th><th scope="col">Track</th></tr></thead><tbody><tr class="job-row is-pending">
+<td data-label="Origin"><div class="cv"><span class="lane-code">MIA → BKK</span> <span class="t t-im">IM</span><span class="mono-sub plain">Aircraft parts</span></div></td>
+<td data-label="Pcs / Weight"><div class="cv"><span class="mono">4 pcs / 8 kg</span></div></td>
+<td data-label="ETD origin"><div class="cv"><span class="uk">PENDING</span></div></td>
+<td data-label="Flight"><div class="cv"><span class="mono">TK058 (IST-BKK) dep IST 25-Dec 15:44</span></div></td>
+<td data-label="ETA BKK"><div class="cv">Sat 26-Dec</div></td>
+<td data-label="ATA BKK"><div class="cv">Sat 26-Dec</div></td>
+<td data-label="Terminal"><div class="cv">BFS (TK) - status from mail only</div></td>
+<td data-label="MAWB"><div class="cv"><span class="mono" data-copy="235-34444535" title="Tap to copy">235-3444 4535</span></div></td>
+<td data-label="Customs / docs"><div class="cv"><span class="uk">Arrived BKK; FZ transfer pending - VAA docs ready at FZ warehouse (30-Dec)</span><span class="mono-sub">Docs: Power of attorney, onward broker contact at destination, cargo photos (requested 28/29-Dec); original FZ request docs</span></div></td>
+<td data-label="Storage / onward"><div class="cv">Sun 27-Dec<span class="mono-sub">Free zone storage until 05-Jan-2027, then truck to Myawaddy (onward broker)</span></div></td>
+<td data-label="Notes"><div class="cv"><span class="note">GCR, non-DG</span><span class="mono-sub">Updated 30-Dec-2026 10:25 BKK</span></div></td>
+<td data-label="Status"><div class="cv"><span class="status-chip status-chip--warn">Arrived - awaiting FZ transfer</span></div></td>
+<td data-label="Track"><div class="cv"><div class="track-actions"><a class="btn-track" href="https://www.track-trace.com/aircargo" target="_blank" rel="noopener noreferrer" data-copy="235-34444535" title="Copies 235-34444535 — paste it on the tracking page">Track MAWB ↗</a></div></div></td></tr></tbody></table></div></details>
+<p class="ledger-footnote">Track MAWB opens the airline/terminal tracking page in a new tab and copies the MAWB number — paste it into the page (tap a MAWB to copy it). Thai Cargo covers TG / VZ / SQ / VV / W5 / CA at BKK; other BKK airlines open BFS. AGS / DMK jobs have no public tracking link. HAWB and shipper agent stay off this public board.</p>
+</div>
 </div></section></main>
 <footer class="footer"><div class="container container--wide footer-inner"><div class="footer-company"><p class="footer-name">Freight Express International Co., Ltd.</p>
 <p class="footer-note">Air shipments status board — read-only view of the FEI air ledger.</p></div><p class="footer-domain">air.feilogistics.app</p></div></footer>
-<script>document.addEventListener('click',function(e){var t=e.target.closest('[data-copy]');if(!t)return;var v=t.getAttribute('data-copy');
-try{navigator.clipboard.writeText(v);}catch(x){}if(t.classList.contains('mono')){var o=t.textContent;t.textContent='Copied';setTimeout(function(){t.textContent=o},900);}});</script>
+<script>
+document.addEventListener('click',function(e){var t=e.target.closest('[data-copy]');if(!t)return;var v=t.getAttribute('data-copy');
+try{navigator.clipboard.writeText(v);}catch(x){}if(t.classList.contains('mono')){var o=t.textContent;t.textContent='Copied';setTimeout(function(){t.textContent=o},900);}});
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.board-tab'));
+  function show(id){
+    tabs.forEach(function(tab){
+      var on=tab.getAttribute('aria-controls')===id;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on?'true':'false');
+      var panel=document.getElementById(tab.getAttribute('aria-controls'));
+      if(panel) panel.hidden=!on;
+    });
+  }
+  tabs.forEach(function(tab){tab.addEventListener('click',function(){
+    var id=tab.getAttribute('aria-controls');
+    show(id);
+    history.replaceState(null,'', id==='panel-inbound'?'#inbound':'#export');
+  });});
+  function fromHash(){show(location.hash==='#inbound'?'panel-inbound':'panel-export');}
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
+</script>
 </body></html>
